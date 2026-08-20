@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Soluciones Financieras Independientes</title>
+
+<meta name="description"
+content="Información y orientación financiera independiente para conocer y comparar alternativas de manera clara y responsable.">
+
+<meta name="robots" content="index,follow">
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    color:#263746;
+    background:#f5f7f9;
+    line-height:1.6;
+}
+
+.container{
+    width:92%;
+    max-width:1100px;
+    margin:auto;
+}
+
+header{
+    background:#ffffff;
+    border-bottom:1px solid #e3e7ea;
+}
+
+.nav{
+    min-height:72px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    font-size:21px;
+    font-weight:700;
+    color:#18384d;
+}
+
+nav a{
+    margin-left:22px;
+    color:#526571;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.hero{
+    background:#18384d;
+    color:#ffffff;
+    padding:90px 0;
+}
+
+.hero-content{
+    max-width:760px;
+}
+
+.hero small{
+    color:#d5ad59;
+    font-weight:bold;
+    letter-spacing:1.5px;
+}
+
+.hero h1{
+    font-size:clamp(38px,6vw,60px);
+    line-height:1.1;
+    margin:18px 0;
+}
+
+.hero p{
+    color:#d9e3e8;
+    font-size:18px;
+    max-width:700px;
+}
+
+.button{
+    display:inline-block;
+    margin-top:28px;
+    padding:13px 22px;
+    background:#d5ad59;
+    color:#18384d;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:5px;
+}
+
+section{
+    padding:75px 0;
+}
+
+.section-title{
+    max-width:720px;
+    margin-bottom:38px;
+}
+
+.section-title small{
+    color:#a77c2b;
+    font-weight:bold;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+.section-title h2{
+    color:#18384d;
+    font-size:34px;
+    margin:8px 0 12px;
+}
+
+.section-title p{
+    color:#687983;
+}
+
+.about{
+    background:#ffffff;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:45px;
+}
+
+.card{
+    background:#ffffff;
+    border:1px solid #dce3e7;
+    border-radius:7px;
+    padding:30px;
+}
+
+.card h3{
+    color:#18384d;
+    margin-bottom:12px;
+}
+
+.card p{
+    color:#687983;
+    font-size:15px;
+}
+
+.services{
+    background:#f5f7f9;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+}
+
+.service{
+    background:#ffffff;
+    border:1px solid #dce3e7;
+    padding:28px;
+    border-radius:7px;
+}
+
+.service h3{
+    color:#18384d;
+    margin-bottom:10px;
+}
+
+.service p{
+    color:#687983;
+    font-size:14px;
+}
+
+.steps{
+    background:#ffffff;
+}
+
+.step{
+    border-left:3px solid #d5ad59;
+    padding:20px 25px;
+    margin-bottom:18px;
+    background:#fafbfc;
+}
+
+.step strong{
+    color:#18384d;
+}
+
+.contact{
+    background:#18384d;
+    color:#ffffff;
+}
+
+.contact h2{
+    font-size:35px;
+    margin-bottom:15px;
+}
+
+.contact p{
+    color:#d5e0e6;
+    margin-bottom:10px;
+}
+
+.notice{
+    background:#fffdf5;
+    border-top:1px solid #eadfbf;
+    border-bottom:1px solid #eadfbf;
+    padding:28px 0;
+}
+
+.notice p{
+    color:#665f50;
+    font-size:14px;
+}
+
+footer{
+    background:#0d222f;
+    color:#ffffff;
+    padding:40px 0 20px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.4fr 1fr 1fr;
+    gap:35px;
+}
+
+footer h3{
+    margin-bottom:12px;
+}
+
+footer p,
+footer li{
+    color:#aebbc2;
+    font-size:14px;
+}
+
+footer ul{
+    list-style:none;
+}
+
+footer li{
+    margin-bottom:7px;
+}
+
+footer a{
+    color:#aebbc2;
+    text-decoration:none;
+}
+
+.copyright{
+    border-top:1px solid #ffffff18;
+    margin-top:30px;
+    padding-top:18px;
+    text-align:center;
+    color:#82919a;
+    font-size:12px;
+}
+
+@media(max-width:800px){
+
+    nav{
+        display:none;
+    }
+
+    .grid,
+    .services-grid,
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    section{
+        padding:55px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container nav">
+
+<div class="logo">
+Soluciones Financieras Independientes
+</div>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#nosotros">Quiénes somos</a>
+<a href="#servicios">Servicios</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+</div>
+</header>
+
+
+<main>
+
+<section class="hero" id="inicio">
+<div class="container hero-content">
+
+<small>INFORMACIÓN Y ORIENTACIÓN</small>
+
+<h1>
+Conoce tus alternativas financieras
+</h1>
+
+<p>
+Ofrecemos información y orientación independiente
+para ayudarte a comprender diferentes alternativas
+financieras y tomar decisiones de manera informada.
+</p>
+
+<a href="#servicios" class="button">
+Conocer nuestros servicios
+</a>
+
+</div>
+</section>
+
+
+<section class="about" id="nosotros">
+<div class="container">
+
+<div class="section-title">
+<small>Quiénes somos</small>
+
+<h2>
+Información clara para decisiones responsables
+</h2>
+
+<p>
+Somos un servicio independiente de orientación e
+información financiera. Nuestro objetivo es presentar
+información clara sobre las alternativas disponibles
+y facilitar la comprensión de sus características.
+</p>
+</div>
+
+
+<div class="grid">
+
+<div class="card">
+<h3>Información transparente</h3>
+
+<p>
+Explicamos de forma sencilla las características,
+condiciones y aspectos que deben considerarse antes
+de tomar una decisión.
+</p>
+</div>
+
+<div class="card">
+<h3>Orientación independiente</h3>
+
+<p>
+Nuestro contenido no pretende sustituir la información
+contractual proporcionada por cada entidad financiera.
+</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+
+<section class="services" id="servicios">
+<div class="container">
+
+<div class="section-title">
+<small>Servicios</small>
+
+<h2>
+¿Cómo podemos ayudarte?
+</h2>
+
+<p>
+Consulta información general y orientación sobre
+alternativas financieras.
+</p>
+</div>
+
+
+<div class="services-grid">
+
+<div class="service">
+<h3>Información financiera</h3>
+
+<p>
+Contenido educativo sobre conceptos, productos y
+alternativas financieras.
+</p>
+</div>
+
+
+<div class="service">
+<h3>Comparación de alternativas</h3>
+
+<p>
+Orientación para identificar diferencias entre
+opciones disponibles.
+</p>
+</div>
+
+
+<div class="service">
+<h3>Orientación personalizada</h3>
+
+<p>
+Atención para comprender mejor la información antes
+de contactar directamente al proveedor correspondiente.
+</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+
+<section class="steps">
+<div class="container">
+
+<div class="section-title">
+<small>Proceso</small>
+
+<h2>
+Una forma sencilla de comenzar
+</h2>
+</div>
+
+
+<div class="step">
+<strong>01. Consulta</strong>
+<p>
+Revisa la información disponible y define qué necesitas.
+</p>
+</div>
+
+
+<div class="step">
+<strong>02. Analiza</strong>
+<p>
+Compara las características y condiciones de las
+alternativas que estés considerando.
+</p>
+</div>
+
+
+<div class="step">
+<strong>03. Verifica</strong>
+<p>
+Antes de contratar, confirma directamente con el
+proveedor las condiciones vigentes.
+</p>
+</div>
+
+
+<div class="step">
+<strong>04. Decide</strong>
+<p>
+Toma tu decisión considerando tu situación y las
+condiciones oficiales del producto.
+</p>
+</div>
+
+</div>
+</section>
+
+
+<section class="contact" id="contacto">
+<div class="container">
+
+<h2>
+Contacto
+</h2>
+
+<p>
+Si deseas obtener información sobre nuestros servicios,
+puedes comunicarte mediante los canales oficiales
+indicados a continuación.
+</p>
+
+<p>
+<strong>Responsable:</strong>
+[COLOCA AQUÍ EL NOMBRE REAL]
+</p>
+
+<p>
+<strong>Correo:</strong>
+[COLOCA AQUÍ EL CORREO REAL]
+</p>
+
+<p>
+<strong>Teléfono:</strong>
+[COLOCA AQUÍ EL TELÉFONO REAL]
+</p>
+
+<p>
+<strong>Ciudad:</strong>
+[COLOCA AQUÍ LA CIUDAD REAL]
+</p>
+
+</div>
+</section>
+
+
+<section class="notice">
+<div class="container">
+
+<p>
+<strong>Importante:</strong>
+Este sitio es independiente y no representa a ningún
+banco, cooperativa, fintech u otra entidad financiera,
+salvo que exista una relación comercial expresamente
+indicada. La información publicada tiene carácter
+general y no constituye una promesa de aprobación,
+garantía de resultados ni asesoría financiera regulada.
+Las condiciones de cualquier producto deben verificarse
+directamente con el proveedor correspondiente.
+</p>
+
+</div>
+</section>
+
+</main>
+
+
+<footer>
+
+<div class="container footer-grid">
+
+<div>
+<h3>Soluciones Financieras Independientes</h3>
+
+<p>
+Información y orientación financiera presentada
+de manera clara y responsable.
+</p>
+</div>
+
+
+<div>
+<h3>Información legal</h3>
+
+<ul>
+<li>
+<a href="politica-privacidad.html">
+Política de privacidad
+</a>
+</li>
+
+<li>
+<a href="politica-cookies.html">
+Política de cookies
+</a>
+</li>
+
+<li>
+<a href="terminos-condiciones.html">
+Términos y condiciones
+</a>
+</li>
+</ul>
+</div>
+
+
+<div>
+<h3>Contacto</h3>
+
+<p>
+[CORREO REAL]
+</p>
+
+<p>
+[TELÉFONO REAL]
+</p>
+</div>
+
+</div>
+
+
+<div class="container copyright">
+© 2026 Soluciones Financieras Independientes.
+Todos los derechos reservados.
+</div>
+
+</footer>
+
+</body>
+</html>
